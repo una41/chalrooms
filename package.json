@@ -1,0 +1,36 @@
+{
+  "name": "challenge-house",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "dev:emulator": "vite --host 127.0.0.1 --mode emulator",
+    "emulators": "npm --prefix functions run build && firebase emulators:start --project demo-challenge-house --only auth,firestore,storage,functions",
+    "test": "tsx --test functions/src/domain.test.ts",
+    "test:integration": "tsx --test functions/src/integration.test.ts",
+    "seed:demo": "tsx functions/scripts/seed-demo.ts"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "firebase-tools": "^15.37.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.13.6"
+  }
+}
