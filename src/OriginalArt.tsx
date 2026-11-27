@@ -35,8 +35,10 @@ export function OriginalArt({
       role={label ? "img" : undefined}
       aria-label={label || undefined}
       aria-hidden={label ? undefined : true}
+      focusable="false"
       overflow="hidden"
     >
+      {label && <title>{label}</title>}
       <image
         href={`/assets/design-${sheet}.png`}
         width={width}

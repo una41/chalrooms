@@ -464,3 +464,8 @@ npm run dev:emulator -- --port 5174
 - 원인 확인: 현재 로컬 설정의 asia-northeast3 api 주소에 인증정보 없는 요청을 보냈을 때 HTTP 404와 비JSON 응답. 현재 주소의 API 배포/프로젝트 설정 확인이 필요하며 로그인 자체 실패와 구분. 실제 계정 재로그인은 수행하지 않음.
 - 검증: npm run build 성공. 동일 상태 화면 마크업과 실제 CSS로 390×844 및 1440×900 중앙 정렬/가로 넘침 없음 확인. 임시 검증 파일 삭제.
 - 운영 API 배포, 결제 설정 변경, 연결정보 Git 추가는 하지 않음.
+
+### GPT-2 · 2026-11-28 대체 텍스트 및 SEO 점검
+- 인증 사진/미리보기 alt, 캐릭터/로고/방 일러스트 접근성 이름 확인. 텍스트와 중복되는 보상 그림 및 장식 아이콘은 aria-hidden 유지. OriginalArt에 SVG title 및 focusable=false 보완.
+- 한국어 문서, 서비스 제목, 검색 설명, Open Graph 공유 제목/설명/언어, Twitter 카드, JavaScript 미지원 안내 추가.
+- 현재 공개 소개 페이지 없이 로그인과 개인정보 화면 중심이며 운영 배포 전이므로 noindex,nofollow 적용. 공개 도메인과 소개 페이지가 확정되면 해당 공개 페이지에만 index 허용, canonical/og:url/공유 이미지 절대 URL 및 sitemap 추가 필요. 개인 방/인증 사진은 검색 노출하지 않음. noindex는 접근권한 제어를 대체하지 않음.
